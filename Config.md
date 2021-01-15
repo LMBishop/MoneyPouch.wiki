@@ -18,6 +18,7 @@ Field|Required|Notes|Minecraft Version|Example
 `pricerange.from`|✅|Lowest bound for potential prize.||-
 `pricerange.to`|✅|Highest bound for potential prize.||-
 `options.economytype`|✅|Economy type for prize. Valid economy types [here](#economies)||-
+`options.permission-required`|✅|Either "true" or "false", the permission will be "moneypouch.pouches.<pouch-id>"||-
 ## Examples
 #### `name` [(return)](https://github.com/LMBishop/CommandToItem/wiki/Configuration#valid-fields-for-each-item)
 ```yaml
