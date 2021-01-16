@@ -89,10 +89,13 @@ Field|Required|Notes|Minecraft Version|Example
 ```
 
 # Economies
-**MoneyPouch supports three economies as of now:**
+**MoneyPouch explicitly supports three economies as of now:**
 * [XP `xp`](#xp-xp)
 * [Vault `vault`](#vault-vault)
 * [LemonMobCoins `lemonmobcoins`](#lemonmobcoins-lemonmobcoins)
+
+**MoneyPouch also supports the creation of custom economies, see:**
+* [Custom Economy](https://github.com/LMBishop/MoneyPouch/wiki/Custom-Economy-Types)
 
 To view which economy a specific pouch is using, run /mp list in-game. 
 
