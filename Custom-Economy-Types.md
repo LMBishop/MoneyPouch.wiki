@@ -113,7 +113,7 @@ public class XPEconomyType extends EconomyType {
 }
 ```
 
-Finally, you should register the economy type with MoneyPouch **as the server starts**. All pouches are loaded from the config after the server has fully started up, so ensure your economy type is registered before this event as pouches using your economy will default to Vault if your economy is not registered.
+You need to register the economy type with MoneyPouch **as the server starts**. All pouches are loaded from the config after the server has fully started up, so ensure your economy type is registered before this event as pouches using your economy will default to Vault if your economy is not registered.
 
 The best place to register with MoneyPouch is during your `onEnable`. Make sure MoneyPouch is listed as a `softdepend` to ensure MoneyPouch can accept your registration.
 
