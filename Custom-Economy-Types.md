@@ -42,11 +42,11 @@ economy:
     suffix: " Diamonds"
 ```
 
-You should now see your custom economy listed in **/mp economies**
+You should now see your custom economy listed in **/mpa economies**
 
 ![](https://i.imgur.com/1goPYwK.png)
 
-and on any pouches assigned to them in **/mp list**
+and on any pouches assigned to them in **/mpa list**
 
 ![](https://i.imgur.com/E2y5G4P.png)
 
@@ -75,7 +75,7 @@ The `processPayment` method is called when a prize needs to be given to a player
 
 The `doTransaction` method is called when a player tries to purcahse a pouch from the shop using your currency. This should return false if the player does not have the funds, or any other error occurs, and true if it is successful.
 
-The `toString` method is how the economy type will be represented in **/mp list** and **/mp economies**. You should simply use a human readable version of the currency name.
+The `toString` method is how the economy type will be represented in **/mpa list** and **/mpa economies**. You should simply use a human readable version of the currency name.
 
 ### Example:
 ```java
