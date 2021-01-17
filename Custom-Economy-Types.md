@@ -7,6 +7,7 @@ There are two ways which you can do this, through MoneyPouch or through your own
 |--|--|
 |Simple to do|Cannot be used as a currency in /mpshop|
 |No Java knowledge needed|Economy plugin must have way of giving money by command|
+||No error checking possible|
 
 To add your own economy type, navigate to the directory **/plugins/moneypouch/customeconomytype/**.
 
@@ -17,6 +18,8 @@ The files need to contain the following:
 transaction-prize-command: "<command>"
 ```
 Where <command> is the command to give money. Use **%player%** as a placeholder for the player's name, and **%prize%** as a placeholder for the reward.
+
+**Warning: *ensure the command is correct, should it fail there is no way of MoneyPouch knowing!***
 
 An example can be seen [here](https://github.com/LMBishop/MoneyPouch/blob/master/src/main/resources/customeconomytype/examplecustomeconomy.yml).
 
@@ -68,7 +71,7 @@ You can import MoneyPouch using Maven via [JitPack](https://jitpack.io/#LMBishop
 
 Create a new class which extends [`EconomyType`](https://github.com/LMBishop/MoneyPouch/blob/master/src/main/java/com/leonardobishop/moneypouch/economytype/EconomyType.java).
 
-The `processPayment` method is called when a prize needs to be given to a player.
+The `processPayment` method is called when a prize needs to be given to a player. Should this transaction fail for any reason, throwing a `PaymentFailedException` is advisable, for MoneyPouch to log this error.
 
 The `doTransaction` method is called when a player tries to purcahse a pouch from the shop using your currency. This should return false if the player does not have the funds, or any other error occurs, and true if it is successful.
 
@@ -85,13 +88,12 @@ public class XPEconomyType extends EconomyType {
 
     public XPEconomyType(String prefix, String suffix) {
         super(prefix, suffix);
-        this.plugin = plugin;
     }
 
     @Override
     public void processPayment(Player player, long amount) {
         if (!player.isOnline()) {
-            throw new AssertionError("Player is offline!");
+            throw new PaymentFailedException("Player is offline!", new AssertionError("Player is offline!"));
         }
         player.giveExp(Integer.parseInt(String.valueOf(amount)));
     }
