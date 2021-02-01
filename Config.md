@@ -97,7 +97,7 @@ Field|Required|Notes|Minecraft Version|Example
 **MoneyPouch also supports the creation of custom economies, see:**
 * [Custom Economy](https://github.com/LMBishop/MoneyPouch/wiki/Custom-Economy-Types)
 
-To view which economy a specific pouch is using, run /mpa list in-game. **If an pouch is listed as 'Invalid', then you have specified an incorrect economy in for the pouch in the config.
+To view which economy a specific pouch is using, run /mpa list in-game. **If an pouch is listed as 'Invalid', then you have specified an incorrect economy in for the pouch in the config.**
 
 ![](https://i.imgur.com/o4O0nRo.png)
 
