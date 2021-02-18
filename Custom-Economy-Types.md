@@ -17,7 +17,7 @@ The files need to contain the following:
 ```yaml
 transaction-prize-command: "<command>"
 ```
-Where <command> is the command to give money. Use **%player%** as a placeholder for the player's name, and **%prize%** as a placeholder for the reward.
+Where `<command>` is the command to give money. Use **%player%** as a placeholder for the player's name, and **%prize%** as a placeholder for the reward.
 
 **Warning: *ensure the command is correct, should it fail there is no way of MoneyPouch knowing!***
 
