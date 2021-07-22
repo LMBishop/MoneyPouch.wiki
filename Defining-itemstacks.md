@@ -126,7 +126,7 @@ pouches:
     ...
 ```
 #### `owner` [(return)](#valid-fields-for-each-item)
-This only applies if you have a skull item stack (`PLAYER_HEAD` 1.13+, `SKULL_ITEM` 1.8-1.12). There are three ways to define the player for the skull: by **username**; **uuid**; or, **base64 encoded string**.
+This only applies if you have a skull item stack **(`PLAYER_HEAD` 1.13+, `SKULL_ITEM` 1.8-1.12)**. There are three ways to define the player for the skull: by **username**; **uuid**; or, **base64 encoded string**.
 
 The **preferred method** is to **explicitly specify a base64 encoded string**. Using any of the other two methods require that the player has joined the server before, and may possibly make a request to Mojang (locking the server thread) depending on which server software you use.
 
